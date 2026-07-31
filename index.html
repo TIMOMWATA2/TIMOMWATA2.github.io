@@ -3,58 +3,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Timothy Donald Amwata - Portfolio</title>
     <style>
-        body { 
-            font-family: system-ui, -apple-system, sans-serif; 
-            line-height: 1.6; 
-            max-width: 800px; 
-            margin: 0 auto; 
-            padding: 2rem; 
-            color: #333; 
-        }
-        h1, h2 { color: #2c3e50; border-bottom: 2px solid #edf2f7; padding-bottom: 0.5rem; }
-        .header { text-align: center; margin-bottom: 3rem; }
-        .header h1 { border-bottom: none; margin-bottom: 0.2rem; }
-        .section { margin-bottom: 2.5rem; }
-        .skills { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 1rem; }
-        .skill-tag { background: #e2e8f0; padding: 5px 12px; border-radius: 6px; font-size: 0.9em; font-weight: 500; }
-        .project-item { margin-bottom: 1.5rem; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f4f7f6; padding: 20px; }
+        .container { max-width: 1100px; margin: 0 auto; background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: flex; flex-wrap: wrap; border-radius: 8px; overflow: hidden; }
+        header { width: 100%; background: #1a252f; color: #fff; padding: 40px 30px; text-align: center; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; letter-spacing: 1px; }
+        header h2 { font-size: 1.2em; font-weight: 300; color: #bdc3c7; }
+        .sidebar { width: 33%; background: #ecf0f1; padding: 30px; }
+        .main-content { width: 67%; padding: 30px 40px; }
+        h3 { color: #2c3e50; border-bottom: 2px solid #34495e; padding-bottom: 8px; margin-bottom: 15px; margin-top: 30px; text-transform: uppercase; font-size: 1.1em; letter-spacing: 0.5px; }
+        h3:first-child { margin-top: 0; }
+        h4 { color: #2980b9; margin-top: 15px; margin-bottom: 5px; font-size: 1em; }
+        p, li { margin-bottom: 10px; font-size: 0.95em; color: #444; }
+        ul { margin-left: 20px; }
+        .item { margin-bottom: 20px; }
+        .item-title { font-weight: 600; font-size: 1.05em; color: #2c3e50; }
+        .date-location { font-size: 0.85em; color: #7f8c8d; font-style: italic; margin-bottom: 8px; }
+        .contact-info p { margin-bottom: 8px; font-size: 0.9em; display: flex; align-items: center; }
+        a { color: #2980b9; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .skill-list { list-style: none; margin-left: 0; }
+        .skill-list li { margin-bottom: 5px; }
+        @media (max-width: 768px) { .sidebar, .main-content { width: 100%; } }
     </style>
 </head>
 <body>
-    <header class="header">
-        <h1>[Your Name]</h1>
-        <p>Electrical & Electronics Engineering Student | Data Engineering Enthusiast</p>
-        <p>Nairobi, Kenya | [Your.Email@example.com]</p>
-    </header>
+    <div class="container">
+        <header>
+            <h1>TIMOTHY DONALD AMWATA</h1>
+            <h2>Electrical Engineering Student | Data & Automation Engineering | AI/ML Applications</h2>
+        </header>
+        
+        <aside class="sidebar">
+            <h3>Contact</h3>
+            <div class="contact-info">
+                <p>Nairobi, Kenya</p>
+                <p><a href="mailto:timothy.amwata@email.com">timothy.amwata@email.com</a></p>
+                <p>+254 713158532</p>
+                <p><a href="https://linkedin.com/in/Timothy-Amwata" target="_blank">LinkedIn Profile</a></p>
+                <p><a href="https://github.com/TIMOMWATA2" target="_blank">github.com/TIMOMWATA2</a></p>
+            </div>
 
-    <div class="section">
-        <h2>About Me</h2>
-        <p>Engineering student bridging the gap between physical infrastructure and digital automation. Experienced in power distribution design, control systems, and building automated data pipelines.</p>
-    </div>
+            <h3>Education</h3>
+            <div class="item">
+                <div class="item-title">B.Sc. Electrical Engineering</div>
+                <div class="date-location">University of Nairobi | Expected 2027</div>
+                <p><strong>Relevant coursework:</strong> Control Systems, Digital Communications Systems, Power Systems, Electronics, Electrodynamics, Numerical Methods, Microprocessors, AC Machines</p>
+            </div>
+            <div class="item">
+                <div class="item-title">High School Diploma</div>
+                <div class="date-location">Namilyango College, Uganda</div>
+            </div>
 
-    <div class="section">
-        <h2>Technical Skills</h2>
-        <div class="skills">
-            <span class="skill-tag">Electrical Design (ZWCAD)</span>
-            <span class="skill-tag">Power Systems & Control Systems</span>
-            <span class="skill-tag">Python & Pandas</span>
-            <span class="skill-tag">Supabase</span>
-            <span class="skill-tag">CI/CD (GitHub Actions)</span>
-        </div>
-    </div>
+            <h3>Technical Skills</h3>
+            <h4>Cloud & Data Engineering</h4>
+            <p>Google Cloud Platform (Cloud Storage, BigQuery, Cloud Functions, Cloud Scheduler), ETL pipeline design, Google Colab, Google Sheets automation</p>
+            
+            <h4>AI / ML & LLM Integration</h4>
+            <p>Model Context Protocol (MCP) server development, FastMCP, Groq API, OCR & Vision-Language Model (VLM) document extraction pipelines, prompt engineering, AI/ML certifications</p>
+            
+            <h4>Engineering & Simulation</h4>
+            <p>MATLAB/Octave, Simulink, Wokwi, EasyEDA/SPICE netlists, STEP 7-Micro/WIN (Siemens S7-200 PLC programming), ZWCAD</p>
+            
+            <h4>Electrical Design</h4>
+            <p>Single Line Diagrams (SLD), low-voltage distribution design, MCCB sizing, APFC design, Butterworth/Chebyshev filter design, per-unit system & fault analysis</p>
+            
+            <h4>Analytics & Productivity</h4>
+            <p>Sales & inventory analytics, dead-stock/margin analysis, Notion workflow systems, CapCut video editing, meeting documentation</p>
 
-    <div class="section">
-        <h2>Projects</h2>
-        <div class="project-item">
-            <h3><strong>Commercial Development Electrical Design</strong></h3>
-            <p>Designed a multi-block feeder system and power distribution layout using ZWCAD for a development complex, including load distribution for specialized leisure facilities.</p>
-        </div>
-        <div class="project-item">
-            <h3><strong>Automated Data Pipelines</strong></h3>
-            <p>Developed data ingestion workflows utilizing Python and pandas inside Google Colab, managed remote databases via Supabase, and automated execution with GitHub Actions.</p>
-        </div>
+            <h3>Certifications</h3>
+            <ul class="skill-list">
+                <li>AI/ML Certifications (applied machine learning and AI tooling) from Code Signal</li>
+            </ul>
+
+            <h3>Languages</h3>
+            <ul class="skill-list">
+                <li>English — Fluent</li>
+                <li>Kiswahili — Fluent</li>
+                <li>French — Beginner</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h3>Profile</h3>
+            <p>Final-year Electrical Engineering student at the University of Nairobi (expected 2027) with hands-on experience building cloud data pipelines, AI-powered automation tools, and embedded control systems. Combines core electrical engineering coursework (control systems, power systems, digital communications, microprocessors) with applied software skills in cloud platforms, large language model integration, and full-stack development. Proven track record delivering production-facing tools for a live retail business while managing demanding academic coursework.</p>
+
+            <h3>Professional Experience</h3>
+            <div class="item">
+                <div class="item-title">Sales Analytics & Automation — Shwari Phones</div>
+                <div class="date-location">2025 – Present</div>
+                <ul>
+                    <li>Conduct detailed sales analytics covering revenue, margin analysis, dead-stock identification, and inventory prioritization to inform purchasing decisions.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-title">Event Organizer — Rotaract</div>
+                <div class="date-location">2023</div>
+                <p>Three years of experience planning and executing club events, coordinating logistics, and leading committee work.</p>
+            </div>
+
+            <h3>Selected Projects</h3>
+            <div class="item">
+                <div class="item-title">TransitLink — Matatu SACCO Data Pipeline</div>
+                <div class="date-location">2026</div>
+                <ul>
+                    <li>Designed and built a cloud-based data pipeline case study for a hypothetical matatu SACCO using Google Cloud Storage, BigQuery, Cloud Functions, and Cloud Scheduler.</li>
+                    <li>Architected an end-to-end ETL flow for ingesting, transforming, and scheduling analysis of transit revenue data.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-title">Document Extraction Pipeline</div>
+                <div class="date-location">2026</div>
+                <ul>
+                    <li>Built a PDF/OCR/Vision-Language Model (VLM) extraction pipeline using the Groq API in Google Colab to convert unstructured documents into structured data.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-title">JOBBOT — Job Application Automation Tool</div>
+                <div class="date-location">2026</div>
+                <ul>
+                    <li>Built a React-based tool to automate and streamline job application workflows.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-title">Postmortem — Chess Game Review App</div>
+                <div class="date-location">2026</div>
+                <ul>
+                    <li>Built a self-contained chess game analysis app in vanilla JavaScript, focused on surfacing the intent behind moves rather than raw engine evaluation.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-title">Pipe Climbing Robot — Control & Embedded Systems</div>
+                <div class="date-location">2026</div>
+                <ul>
+                    <li>Designed a control system for a pipe-climbing robot using an ATmega328P microcontroller, L298N motor driver, and HC-SR04 ultrasonic sensors.</li>
+                    <li>Simulated and validated the design in Wokwi and produced a SPICE netlist in EasyEDA.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-title">Residential Electrical Design — Low Voltage Distribution</div>
+                <div class="date-location">2026</div>
+                <ul>
+                    <li>Produced a Single Line Diagram (SLD) for a residential construction site, including MCCB sizing, 400 kVAr APFC design, and busbar specification, drafted in ZWCAD.</li>
+                </ul>
+            </div>
+
+            <h3>Academic Project Work</h3>
+            <ul>
+                <li><strong>Project Management (FEE 442):</strong> Led group coursework producing a full integrated project management document for the Mariakani 400/220kV Substation Upgrade. This involved us imagining a hypothetical situation for academic purposes.</li>
+                <li><strong>PLC Traffic Light Control Lab:</strong> Programmed a Siemens S7-200 PLC in STEP 7-Micro/WIN using TON timers for a traffic light control sequence.</li>
+                <li><strong>Filter Design:</strong> Designed Butterworth and Chebyshev filters and performed crystal gate filter analysis, including Positive Real Function synthesis via Cauer methods.</li>
+            </ul>
+
+            <h3>References</h3>
+            <p>Dr. Oscar Odeng, Senior lecturer of computer science at the department of EEE, UoN- +254721396977.</p>
+        </main>
     </div>
 </body>
 </html>
+
